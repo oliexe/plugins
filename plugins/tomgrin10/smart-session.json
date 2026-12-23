@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-smart-session",
-    "version": "3.10.3",
-    "resolved": "https://registry.npmjs.org/paseo-smart-session/-/paseo-smart-session-3.10.3.tgz",
-    "integrity": "sha512-GOZutMhV6WO3AYqK+CxPDEiGRAELNqYp0HZ3c5cTfPJ9qdGEnTRI//W5ZhUolqaM58lHFaJYiPweFZ+jMZuqew=="
+    "version": "3.10.4",
+    "resolved": "https://registry.npmjs.org/paseo-smart-session/-/paseo-smart-session-3.10.4.tgz",
+    "integrity": "sha512-NkewqLHBmSXo4xlL47fjKndv2jg7kUX37NutGSqsCA4XVBl3KZLVj94s4cGKcH9jFPAolia1bHERDJB7dS3RIQ=="
   },
   "repository": {
     "url": "https://github.com/tomgrin10/paseo-smart-session",
-    "commit": "0eb61b5513e197f961977411ae0fcf6d8169a134"
+    "commit": "69bb37a63f1ccbe13b8c7e602f7dc2e3ec5be4f4"
   },
   "categories": [
     "utils"
@@ -17,57 +17,9 @@
   "submittedAt": "2026-09-10",
   "submittedBy": "tomgrin10",
   "publishedAt": "2026-09-10",
-  "reviewedAt": "2026-12-23T04:43:47Z",
+  "reviewedAt": "2026-12-23T17:32:23Z",
   "listing": {
     "name": "Smart Session",
     "icon": "https://raw.githubusercontent.com/tomgrin10/plugins/a8aae6f8952821dffd06f15b1468a652864cbebc/assets/tomgrin10/smart-session/icon.png"
-  },
-  "review": {
-    "status": "passed",
-    "score": 4,
-    "reviewUrl": "https://github.com/getpaseo/plugins/pull/6841",
-    "platforms": [
-      "desktop",
-      "web",
-      "ios",
-      "android"
-    ],
-    "notes": [],
-    "passed": [
-      {
-        "id": "integrity",
-        "summary": "Verified the published tarball against the npm SHA-512 digest."
-      },
-      {
-        "id": "dependencies",
-        "summary": "The manifest requests no dependency installation or build command."
-      },
-      {
-        "id": "changes",
-        "summary": "Reads session usage and saves the selected workspace for session management."
-      }
-    ],
-    "capabilities": [
-      {
-        "id": "cap.filesystem",
-        "label": "Local session data",
-        "summary": "Reads Claude session and usage data and writes per-session checkpoints and hook settings."
-      },
-      {
-        "id": "cap.agents",
-        "label": "Session actions",
-        "summary": "Uses the Paseo daemon to compact sessions and carry out configured Session Guard actions."
-      },
-      {
-        "id": "cap.network",
-        "label": "Provider usage",
-        "summary": "Uses the configured Claude credentials to check plan usage with Anthropic."
-      },
-      {
-        "id": "cap.plugin-rpc",
-        "label": "Follow-up alerts",
-        "summary": "Shares the IDs of sessions that need manual attention with Follow-up through the daemon."
-      }
-    ]
   }
 }
