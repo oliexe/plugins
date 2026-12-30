@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-smart-session",
-    "version": "3.12.2",
-    "resolved": "https://registry.npmjs.org/paseo-smart-session/-/paseo-smart-session-3.12.2.tgz",
-    "integrity": "sha512-k7YIkpPDj1INMcP7Sfg3hs/saoByclUKmHpsRU0YpAmzrKbUjiUPwdWGeo2U86B1RBkWeO3TKWQY4YHB86iaDQ=="
+    "version": "3.12.3",
+    "resolved": "https://registry.npmjs.org/paseo-smart-session/-/paseo-smart-session-3.12.3.tgz",
+    "integrity": "sha512-iCfy9N/swuFOuJuGNoIVaGhtoDF7Ltt30Rf48QW2x1Mb7sU2N28YrqTV2gfWhJWOBULLpy/6Z6NFPgfk4QC4mA=="
   },
   "repository": {
     "url": "https://github.com/tomgrin10/paseo-smart-session",
-    "commit": "2782fed414e068fb6f67ad8da1f07c507a77921a"
+    "commit": "cca342a9d629f1cf80640739ed791afe6e8d92cb"
   },
   "categories": [
     "utils"
@@ -17,66 +17,9 @@
   "submittedAt": "2026-09-10",
   "submittedBy": "tomgrin10",
   "publishedAt": "2026-09-10",
-  "reviewedAt": "2026-12-29T07:24:18Z",
+  "reviewedAt": "2026-12-30T05:29:36Z",
   "listing": {
     "name": "Smart Session",
     "icon": "https://raw.githubusercontent.com/tomgrin10/plugins/a8aae6f8952821dffd06f15b1468a652864cbebc/assets/tomgrin10/smart-session/icon.png"
-  },
-  "review": {
-    "status": "passed",
-    "score": 4,
-    "reviewUrl": "https://github.com/getpaseo/plugins/pull/7840",
-    "platforms": [
-      "desktop",
-      "web",
-      "ios",
-      "android"
-    ],
-    "notes": [],
-    "passed": [
-      {
-        "id": "integrity",
-        "summary": "Verified the published package against the pinned npm SHA-512 digest."
-      },
-      {
-        "id": "dependencies",
-        "summary": "No dependency installation or build is required."
-      },
-      {
-        "id": "changes",
-        "summary": "Patch release: fixes for Paseo 0.23; private names are taken out of bug report links again. No new dependency, network or file access.",
-        "details": "Compared 3.12.1 and 3.12.2 tarballs: server/host-api.ts is new and runs queued chat rows inside the plugin's own RPC; server/history-shed-host.ts asks the Paseo daemon for an agent's saved session instead of reading Paseo's files; server/report-issue-adapter.ts reads the names to redact on every call and refuses the report when it can't."
-      }
-    ],
-    "capabilities": [
-      {
-        "id": "cap.filesystem",
-        "label": "Local session data",
-        "summary": "Reads Claude session and usage data, writes per-session checkpoints and hook settings, and briefly keeps the text of messages a full session refused.",
-        "details": "server/full.ts keeps refused messages in the plugin's data folder (resend/, readable only by the user) until they are sent again, or for a day at most."
-      },
-      {
-        "id": "cap.agents",
-        "label": "Session actions",
-        "summary": "Uses the Paseo daemon to compact sessions, send refused messages again after that, and carry out configured Session Guard actions.",
-        "details": "A compaction after \"Prompt is too long\", or past the Hard limit setting, needs no click. Turning Smart Compact off turns both off."
-      },
-      {
-        "id": "cap.network",
-        "label": "Provider usage",
-        "summary": "Uses the configured Claude credentials to check plan usage with Anthropic."
-      },
-      {
-        "id": "cap.plugin-rpc",
-        "label": "Follow-up alerts",
-        "summary": "Shares the IDs of sessions that need manual attention with Follow-up through the daemon."
-      },
-      {
-        "id": "cap.publish-as",
-        "label": "Publishing from another account",
-        "summary": "Routes Claude artifact publishing to the main account by default when multiple ZeroSub accounts are configured.",
-        "details": "server/publish-as.ts and server/hooklib/publish-as.mjs; on by default, does nothing with one Claude account."
-      }
-    ]
   }
 }
