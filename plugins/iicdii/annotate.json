@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-annotate",
-    "version": "0.5.1",
-    "resolved": "https://registry.npmjs.org/paseo-annotate/-/paseo-annotate-0.5.1.tgz",
-    "integrity": "sha512-u6SH7pIp/y8GnkBfromthT3o9+95J38+3CfqGfFWA7/+c6AppzUlaAFzp5vxWvYgiWxPRVtCs3oGHnruO6DaCQ=="
+    "version": "0.5.3",
+    "resolved": "https://registry.npmjs.org/paseo-annotate/-/paseo-annotate-0.5.3.tgz",
+    "integrity": "sha512-wCJcof/6WyKDiEV9Rqf6YEeCiFDp/DxuxDWB3lkL7i6uylmQ1wnP2+8WGLjFCF5WS2hieMwV3MP+wx7Hd1YfGw=="
   },
   "repository": {
     "url": "https://github.com/iicdii/paseo-annotate",
-    "commit": "e392669abd8d355867da53edeceabda696c2d1c1"
+    "commit": "ab37f80696005f356c2e5f86d10e38c7e77f633a"
   },
   "categories": [
     "utils"
@@ -17,32 +17,5 @@
   "submittedAt": "2026-12-02T15:02:53Z",
   "submittedBy": "iicdii",
   "publishedAt": "2026-12-02T16:02:47Z",
-  "reviewedAt": "2026-12-23T03:08:44Z",
-  "review": {
-    "status": "passed",
-    "score": 4,
-    "reviewUrl": "https://github.com/getpaseo/plugins/pull/6571",
-    "platforms": [
-      "desktop",
-      "web"
-    ],
-    "notes": [],
-    "passed": [
-      {
-        "id": "integrity",
-        "summary": "Verified the npm archive against its published SHA-512 digest."
-      },
-      {
-        "id": "obfuscation",
-        "summary": "The reviewed source is readable."
-      }
-    ],
-    "capabilities": [
-      {
-        "id": "cap.chat",
-        "label": "Chat selections",
-        "summary": "Includes selected passages and comments in your next message."
-      }
-    ]
-  }
+  "reviewedAt": "2027-01-01T05:31:18Z"
 }
